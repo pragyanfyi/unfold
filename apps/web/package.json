@@ -52,7 +52,7 @@
   },
   "devDependencies": {
     "@axe-core/playwright": "^4.14.0",
-    "@cloudflare/vite-plugin": "^1.70.1",
+    "@cloudflare/vite-plugin": "^1.70.2",
     "@copilotkit/aimock": "^1.48.1",
     "@playwright/test": "^1.65.1",
     "@testing-library/dom": "^10.4.2",
@@ -68,6 +68,6 @@
     "typescript": "^7.0.2",
     "vite": "^8.4.0",
     "vitest": "^5.1.2",
-    "wrangler": "^4.165.0"
+    "wrangler": "^4.169.1"
   }
 }
