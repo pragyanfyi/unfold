@@ -115,8 +115,8 @@ importers:
         specifier: ^1.70.1
         version: 1.70.1(@types/node@26.6.6)(vite@8.3.8(@types/node@26.6.6)(esbuild@0.28.2)(jiti@2.7.0))(workerd@1.20261118.1)(wrangler@4.165.0(@types/node@26.6.6)(vitest@5.1.1))
       '@copilotkit/aimock':
-        specifier: ^1.48.0
-        version: 1.48.0(vitest@5.1.1)
+        specifier: ^1.48.1
+        version: 1.48.1(vitest@5.1.1)
       '@playwright/test':
         specifier: ^1.65.1
         version: 1.65.1
@@ -603,8 +603,8 @@ packages:
       '@tanstack/react-query': ^5.0.0
       convex: ^1.29.3
 
-  '@copilotkit/aimock@1.48.0':
-    resolution: {integrity: sha512-i6gNetBqgelSi3+Lf+y7Z1vUivxWbioImnb/FuVkVHzh7HwVyO/vQ9UA/IBcqWtsL6QOLgrr1w7KHsyyuHTiCg==}
+  '@copilotkit/aimock@1.48.1':
+    resolution: {integrity: sha512-qaHJElsWsLyF+QFCYBORd5kg4TJFUBLWg/c79/r33Ct3DcJhm61jtN0wcQ8H/lVqw/o7V9fH2mLyQepTg+ks+w==}
     engines: {node: '>=20.15.0'}
     hasBin: true
     peerDependencies:
@@ -5051,7 +5051,7 @@ snapshots:
       '@tanstack/react-query': 5.108.2(@types/react@19.3.0)(react@19.3.1)
       convex: 1.51.0(react@19.3.1)
 
-  '@copilotkit/aimock@1.48.0(vitest@5.1.1)':
+  '@copilotkit/aimock@1.48.1(vitest@5.1.1)':
     optionalDependencies:
       vitest: 5.1.1(@edge-runtime/vm@5.0.0)(@opentelemetry/api@1.10.0)(@types/node@26.6.6)(@vitest/coverage-v8@5.1.2)(jsdom@31.0.1)(vite@8.3.8(@types/node@26.6.6)(esbuild@0.28.2)(jiti@2.7.0))
 
