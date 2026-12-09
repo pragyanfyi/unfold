@@ -1,5 +1,16 @@
 # Changelog
 
+## [0.9.1](https://github.com/pragyanfyi/unfold/compare/v0.9.0...v0.9.1) (2026-12-09)
+
+
+### Bug Fixes
+
+* **deps:** bump lucide-react from 1.77.0 to 1.82.0 ([#114](https://github.com/pragyanfyi/unfold/issues/114)) ([98c0c88](https://github.com/pragyanfyi/unfold/commit/98c0c88fc2d3fe0f46bbc76928871b86394e6858))
+* **deps:** bump lucide-react from 1.82.0 to 1.87.0 ([#126](https://github.com/pragyanfyi/unfold/issues/126)) ([ae4e42a](https://github.com/pragyanfyi/unfold/commit/ae4e42a7abf4c49189734a4d1a1f5d10467dda1f))
+* **deps:** bump the tanstack group across 1 directory with 2 updates ([#120](https://github.com/pragyanfyi/unfold/issues/120)) ([30c8322](https://github.com/pragyanfyi/unfold/commit/30c83228416f5271a78cc6d51245025cd13da97b))
+* **deps:** bump the tanstack group with 2 updates ([#110](https://github.com/pragyanfyi/unfold/issues/110)) ([7751e27](https://github.com/pragyanfyi/unfold/commit/7751e273374ba90c546381a47797b7de543e6cd0))
+* **deps:** bump the tanstack group with 5 updates ([#122](https://github.com/pragyanfyi/unfold/issues/122)) ([6043296](https://github.com/pragyanfyi/unfold/commit/6043296fc884b48b1a46bbbf5af1c4df038b7bda))
+
 ## [0.9.0](https://github.com/pragyanfyi/unfold/compare/v0.8.0...v0.9.0) (2026-11-26)
 
 
